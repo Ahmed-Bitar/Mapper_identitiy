@@ -1,0 +1,6 @@
+@Mapper_identitiy_HostAddress = http://localhost:5285
+
+GET {{Mapper_identitiy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
